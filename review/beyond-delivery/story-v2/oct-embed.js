@@ -178,6 +178,7 @@
           for(const node of screen.querySelectorAll('div')){const cs=screen.defaultView.getComputedStyle(node);if(cs.height==='5px'&&['134px','140px'].includes(cs.width)&&cs.position==='absolute')node.dataset.deckHomeBar='true';}
           const text=[...screen.querySelectorAll('*')].find(el=>!el.childElementCount&&el.textContent.trim()==='Search DoorDash');
           let footer=text;while(footer&&footer.parentElement){const cs=screen.defaultView.getComputedStyle(footer);if(cs.position==='absolute'&&cs.bottom==='0px'&&cs.zIndex==='100')break;footer=footer.parentElement;}
+
         }
         const heading=[...screen.querySelectorAll('*')].find(el=>el.childElementCount===0&&el.textContent.trim()==='Your past orders');
         let section=heading?.parentElement;

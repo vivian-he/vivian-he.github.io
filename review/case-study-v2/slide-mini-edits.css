@@ -1,0 +1,29 @@
+/* Slide 22 uses slide 16's copy-and-three-frames composition. */
+#slide .slide-layout.map-side-by-side .slide-copy{display:block!important;left:68px!important;width:310px!important}
+#slide .slide-layout.map-side-by-side .slide-visual{left:450px!important;top:50%!important;transform:translateY(-50%)!important;width:682px!important;height:535px!important;align-items:center!important}
+#slide .map-side-by-side .map-options{height:535px;grid-template-columns:repeat(3,210px);gap:26px;align-items:center}
+#slide .map-side-by-side .map-option-media.deck-screen-surface{width:210px!important;height:455.267px!important;margin:0!important;border-radius:20px!important}
+#slide .map-side-by-side .map-option h3{font-size:13px!important;font-weight:400!important;line-height:1.5!important;letter-spacing:0!important;min-height:0!important;text-align:center;margin:14px 0 0!important;color:#747980}
+#slide .map-side-by-side .concept-tradeoffs{font-size:12px;line-height:1.4;white-space:normal;margin:6px 0 0;text-align:center}
+
+#slide .subtitle-lines .slide-copy p[data-copy="subtitle"]{white-space:pre-line!important}
+
+/* Align each concept caption and tradeoff with its own frame. */
+#slide .map-side-by-side .map-option h3,
+#slide .map-side-by-side .concept-tradeoffs{text-align:left!important;width:210px!important}
+#slide .map-side-by-side .concept-tradeoffs{align-items:flex-start!important;justify-content:flex-start!important}
+#slide .map-side-by-side .concept-pro,
+#slide .map-side-by-side .concept-con{justify-content:flex-start!important;text-align:left!important}
+
+#slide .discovery-live-showcase .slide-copy h1{margin-bottom:28px!important}
+#slide .discovery-live-showcase .slide-copy p[data-copy="subtitle"]{margin-top:0!important}
+
+#slide .map-side-by-side .map-option h3 deck-screen-caption{text-align:left!important}
+
+/* Keep the Why Amazon heading at its existing position; reasons sit beneath. */
+#slide .why-amazon-slide .slide-copy{left:68px!important;top:319.2px!important;transform:none!important;width:335px!important}
+#slide .why-amazon-slide .slide-copy h1{margin-bottom:28px!important}
+
+/* Amazon photo: preserve the full landscape composition. */
+#slide .why-amazon-slide .slide-visual{left:465px!important;top:86px!important;width:667px!important;height:500px!important}
+#slide .why-amazon-slide .visual-figure img{width:667px!important;max-height:500px!important;object-fit:contain;border-radius:12px}

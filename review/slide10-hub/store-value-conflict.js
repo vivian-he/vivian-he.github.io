@@ -42,6 +42,6 @@ let queued=false;new MutationObserver(()=>{if(!queued){queued=true;requestAnimat
 (()=>{const q=new URLSearchParams(location.search);if(q.get('storecase')!=='price-comparison')return;
 const style=document.createElement('style');style.textContent=`
 html:root:root:root body .featured-card__meta,html:root:root:root body .h-item-card__meta{display:flex!important;flex-direction:column!important;align-items:flex-start!important;}
-html:root:root:root body .featured-card__meta>.featured-card__price-row,html:root:root:root body .h-item-card__meta>.h-item-card__price-row{order:4!important;margin-top:10px!important;}
+html:root:root:root body .featured-card__meta>.featured-card__price-row,html:root:root:root body .h-item-card__meta>.h-item-card__price-row{order:4!important;margin-top:0!important;}
 html:root:root:root body .featured-card__meta>.mb-offer-applied-row,html:root:root:root body .h-item-card__meta>.mb-offer-applied-row{order:5!important;margin:4px 0 0!important;align-self:flex-start!important;}
 `;document.head.append(style);})();

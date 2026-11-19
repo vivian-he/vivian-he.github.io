@@ -1,6 +1,5 @@
-import {RewardsMapPlayer,REWARDS_SOURCE as BASE_REWARDS_SOURCE} from './scene-player.js?v=basemap4';
+import {RewardsMapPlayer,REWARDS_SOURCE} from './scene-player.js';
 
-const REWARDS_SOURCE = BASE_REWARDS_SOURCE + '&liveMapOnly=1';
 const ROOT=new URL('./',import.meta.url);
 const FRAMES=new URL('./audit-frames.json',ROOT);
 
@@ -9,7 +8,7 @@ class RewardsMapComparison extends HTMLElement {
     if(this.shadowRoot)return;
     this.afterAutoplay=this.hasAttribute('after-autoplay');this.manualAfter=this.getAttribute('playback')==='manual';this.hoverPlayback=['hover','manual'].includes(this.getAttribute('playback'));this.beforeHovered=false;this.afterHovered=false;this.frameIndex=0;this.reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
     const root=this.attachShadow({mode:'open'});
-    root.innerHTML=`<link rel="stylesheet" href="${new URL('./component.css',ROOT)}"><div class="comparison" aria-label="Original and updated rewards map behavior"><figure><figcaption>Before</figcaption><div class="screen"><img class="before-frame" src="${new URL('./audit-frames/frame-000.webp',ROOT)}" alt="Original Going Out map audit recording with crowded pins and map movement"><img class="before-record-mask" src="${new URL('./audit-record-mask.webp',ROOT)}" alt="" aria-hidden="true"></div></figure><figure><figcaption>After</figcaption><div class="screen after-screen"><iframe class="scene-pending" title="Final V3 In-Store Rewards map and store cards" src="${REWARDS_SOURCE}"></iframe></div></figure></div><span class="status" role="status">Loading V3 map</span>`;
+    root.innerHTML=`<link rel="stylesheet" href="${new URL('./component.css',ROOT)}"><div class="comparison" aria-label="Original and updated rewards map behavior"><figure><figcaption>Before</figcaption><div class="screen"><img class="before-frame" src="${new URL('./audit-frames/frame-000.webp',ROOT)}" alt="Original Going Out map audit recording with crowded pins and map movement"><img class="before-record-mask" src="${new URL('./audit-record-mask.webp',ROOT)}" alt="" aria-hidden="true"></div></figure><figure><figcaption>After (+5% conversion)</figcaption><div class="screen after-screen"><iframe class="scene-pending" title="Final V3 In-Store Rewards map and store cards" src="${REWARDS_SOURCE}"></iframe></div></figure></div><span class="status" role="status">Loading V3 map</span>`;
     this.root=root;this.screen=root.querySelector('.after-screen');this.frame=this.screen.querySelector('iframe');this.image=root.querySelector('.before-frame');this.status=root.querySelector('.status');
     this.player=this.makePlayer(this.frame,false);
     if(this.hoverPlayback){
@@ -56,23 +55,14 @@ class RewardsMapComparison extends HTMLElement {
       if(!this.isConnected||frame!==this.frame)return;
       const doc=frame.contentDocument;
       if(doc?.querySelector('.pedregal-snap-sheet[data-snap="rest"]')&&doc.querySelectorAll('.go-pin').length>4){
-        this.applyDeckChrome(doc);
+        if(this.manualAfter){
+          const clean=doc.createElement('script');clean.src='/review/shared/touch-interactions.js?v=consistent-6';doc.head.append(clean);
+        }
         frame.classList.remove('scene-pending');frame.classList.add('scene-on-top');this.dataset.phase='dashboard';
         this.swapTimer=setTimeout(()=>{if(this.canPlayAfter())player.play();},550);
       }else if(++attempts<180)this.swapTimer=setTimeout(check,100);
       else this.setStatus('V3 map unavailable');
     };check();
-  }
-  applyDeckChrome(doc){
-    if(!this.manualAfter&&!this.hasAttribute('deck-chrome'))return;
-    const chrome=doc.createElement('style');
-    chrome.textContent='[data-deck-hidden-homebar]{display:none!important}.dynamic-island,[class*="__island"],[class$="-island"],div[style*="width: 131px"][style*="height: 40px"]{visibility:hidden!important}.phone:after{display:none!important}.home-indicator,.home-bar,.homeIndicator,[class*="home-indicator"],[class*="homeIndicator"],[class*="home-bar"],.after-home-indicator,.reorder-sheet-home-indicator,div[style*="width: 134px"][style*="height: 5px"],div[style*="width: 140px"][style*="height: 5px"]{display:none!important}';
-    doc.head.append(chrome);
-    if(this.manualAfter){
-      const clean=doc.createElement('script');
-      clean.src='/review/shared/touch-interactions.js?v=consistent-6';
-      doc.head.append(clean);
-    }
   }
   bufferedRestart(){
     if(this.pendingFrame||!this.canPlayAfter())return;
@@ -87,7 +77,6 @@ class RewardsMapComparison extends HTMLElement {
       if(!this.isConnected||frame!==this.pendingFrame)return;
       const doc=frame.contentDocument;
       if(doc?.querySelector('.pedregal-snap-sheet[data-snap="rest"]')&&doc.querySelectorAll('.go-pin').length>4){
-        this.applyDeckChrome(doc);
         const previous=this.frame,oldPlayer=this.player;
         this.frame=frame;this.player=player;this.pendingFrame=null;this.pendingPlayer=null;
         frame.classList.remove('scene-pending');frame.classList.add('scene-on-top');

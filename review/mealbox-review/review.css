@@ -29,3 +29,6 @@
 .order-info{display:flex;flex-direction:column;padding-bottom:22px}
 .order-info>*{flex-shrink:0}
 .order-info>.entry{margin-top:12px}
+
+/* Keep the tracking sheet snug beneath its feedback entry. */
+.tracking .order-info{top:auto;bottom:0;height:auto;padding-bottom:12px}

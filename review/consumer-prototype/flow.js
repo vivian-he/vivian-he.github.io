@@ -43,7 +43,9 @@
   };
   if(f.contentDocument?.readyState==='complete'&&f.contentDocument.location.href!=='about:blank')reveal();else f.addEventListener('load',reveal,{once:true});
  }
- function back(){const previous=stack.pop();if(!previous){show('home',{back:true});return}show(previous.state,{back:true});}
+ function back(){const previous=stack.pop();if(!previous){
+  if(window.frameElement?.hasAttribute('data-home-consumer-flow')){parent.postMessage({type:'consumer:back-home'},location.origin);return}
+  show('home',{back:true});return}show(previous.state,{back:true});}
  function navigate(state){show(state)}
  function bind(doc){
   if(doc?.defaultView&&!doc.__storeClickBackBound&&q.get('storeClickBack')==='1')doc.defaultView.addEventListener('click',e=>{if(active?.state!=='store')return;e.preventDefault();e.stopImmediatePropagation();back();parent.postMessage({type:'consumer:state',state:active?.state},location.origin);},true);if(doc)doc.__storeClickBackBound=true;if(!doc?.documentElement||doc.__masterBound||doc.defaultView.CONSUMER_EXPERIENCE&&doc.defaultView.CONSUMER_EXPERIENCE!==world)return;doc.__masterBound=true;

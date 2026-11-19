@@ -14,7 +14,7 @@ function patch(){
   if(scroller){const update=()=>header.classList.toggle('is-scrolled',scroller.scrollTop>54);scroller.addEventListener('scroll',update,{passive:true});update();}
 
   header.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-   if(b.hasAttribute('data-mealbox-entry')){location.assign('/review/consumer-prototype/index.html?state=hub&world='+(window.CONSUMER_EXPERIENCE||'after')+'&routes=experience-1');return}
+   if(b.hasAttribute('data-mealbox-entry')){if(location.pathname.endsWith('/current-home.html')){window.dispatchEvent(new CustomEvent('consumer:navigate',{detail:{state:'hub'}}));return}location.assign('/review/consumer-prototype/index.html?state=hub&world='+(window.CONSUMER_EXPERIENCE||'after')+'&routes=experience-1');return}
    const label=b.dataset.sourceLabel||b.getAttribute('aria-label')||b.textContent.trim();
    const original=[...source.querySelectorAll('button'),...nav.querySelectorAll('button')].find(x=>(x.getAttribute('aria-label')||x.textContent.trim())===label);
    original?.click();

@@ -100,7 +100,13 @@ async function signalWhenReady(token,previousDoc){
  }
  parent.postMessage({type:'deck-autoplay-ready'},location.origin);return
 }}
-  }else if(doc.querySelector('.after-notification')){
+  }else if(doc.querySelector('.after-notification')||params.get('start')==='celebration'&&doc.querySelector('.after-prompt')){
+   if(params.get('start')==='celebration'){
+    const style=doc.createElement('style');style.textContent='.after-sheet,.after-scrim{animation:none!important;transition:none!important}.after-dashboard{visibility:hidden!important}.journey-home-backdrop{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}';doc.head.append(style);
+    const backdrop=doc.createElement('iframe');backdrop.className='journey-home-backdrop';backdrop.title='DoorDash Home backdrop';backdrop.src='/review/beyond-delivery/story-v2/oct-embed.html?flow=store&autoplay=0&contextual=home&deckchrome=clean&assets=home-rewards-21';doc.querySelector('.after-app').prepend(backdrop);
+    frame.contentWindow.postMessage({type:'base-after:reset',stage:'prompt'},location.origin);
+    parent.postMessage({type:'deck-autoplay-ready'},location.origin);return
+   }
    if(params.get('start')==='notification'){parent.postMessage({type:'deck-autoplay-ready'},location.origin);return}
    // The source's review stage is the actual feedback screen; skip its lock-screen prelude here.
    frame.contentWindow.postMessage({type:'base-after:reset',stage:'review'},location.origin);
@@ -110,6 +116,6 @@ async function signalWhenReady(token,previousDoc){
  }
  status('Paused · prototype unavailable');
 }
-function loadFlow(){const previousDoc=frame.contentDocument;status('Loading prototype');frame.src='../base-after/dist/'+(isForYou?'?flow=for-you':'?flow=review');signalWhenReady(generation,previousDoc)}
+function loadFlow(){const previousDoc=frame.contentDocument;status('Loading prototype');frame.src='../base-after/dist/'+(isForYou?'?flow=for-you':params.get('start')==='celebration'?'?flow=review&stage=prompt':'?flow=review');signalWhenReady(generation,previousDoc)}
 loadFlow();
 </script>

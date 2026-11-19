@@ -18,5 +18,5 @@ const player=new RewardsMapPlayer(frame,{onReady:async()=>{
 frame.style.visibility='visible';document.documentElement.dataset.ready='true';document.documentElement.dataset.startState=state;
  }catch(error){document.documentElement.dataset.error=error.message;frame.style.visibility='visible'}
 }});
-frame.addEventListener('load',()=>player.attach());frame.src=REWARDS_SOURCE+'&assets=phone-clean-6';
+frame.addEventListener('load',()=>player.attach());frame.src=REWARDS_SOURCE+'&assets=phone-clean-6'+(state==='dashboard'?'&claimSheet=always':'');
 </script></body></html>
