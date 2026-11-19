@@ -22,8 +22,8 @@
 
 // A clipped, in-screen pointer avoids the browser cursor fallback at iframe edges.
 (()=>{function init(){
- const root=document.documentElement;if(!root)return;if(root.dataset.phonePointerVersion==='consistent-16')return;
- root.dataset.phonePointerVersion='consistent-16';root.setAttribute('data-phone-tap-pointer','');
+ const root=document.documentElement;if(!root)return;if(root.dataset.phonePointerVersion==='consistent-17')return;
+ root.dataset.phonePointerVersion='consistent-17';root.setAttribute('data-phone-tap-pointer','');
  document.getElementById('stable-phone-tap-pointer')?.remove();document.querySelector('.deck-edge-tap-pointer')?.remove();
  const svg="<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"100\" height=\"100\" viewBox=\"0 0 100 100\"><defs><filter id=\"s\" x=\"-25%\" y=\"-25%\" width=\"150%\" height=\"150%\"><feGaussianBlur stdDeviation=\"3.5\"/><feOffset dy=\"1\"/></filter><mask id=\"outside\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"100\" height=\"100\"><rect width=\"100\" height=\"100\" fill=\"white\"/><circle cx=\"50\" cy=\"50\" r=\"41.5\" fill=\"black\"/></mask></defs><g mask=\"url(#outside)\"><circle cx=\"50\" cy=\"50\" r=\"41.5\" fill=\"black\" fill-opacity=\".22\" filter=\"url(#s)\"/></g><circle cx=\"50\" cy=\"50\" r=\"41.5\" fill=\"white\" fill-opacity=\".58\"/></svg>";
  const style=document.createElement('style');style.id='stable-phone-tap-pointer';
