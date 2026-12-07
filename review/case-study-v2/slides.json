@@ -10,11 +10,8 @@
     "brand": false,
     "layout": "about-me",
     "introScreen": "greeting",
-    "education": "Carnegie Mellon IS & HCI • Columbia MBA",
-    "educationEmphasis": [
-      "Carnegie Mellon",
-      "Columbia"
-    ]
+    "education": "Education: HCI • CS • MBA",
+    "educationEmphasis": []
   },
   {
     "id": "intro-personal",
@@ -113,12 +110,19 @@
     "layout": "section-divider",
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 0
+    "chapterIndex": 0,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-preview-opening",
@@ -200,26 +204,33 @@
     "id": "rewards-direction-divider",
     "project": "In-Store Rewards",
     "eyebrow": "",
-    "title": "Reset the roadmap",
+    "title": "Reframe the roadmap",
     "subtitle": "",
     "brand": false,
     "layout": "section-divider",
     "visual": null,
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 1
+    "chapterIndex": 1,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-ambition",
     "project": "In-Store Rewards",
     "eyebrow": "",
     "title": "Initial vision:\nan opinionated recommender",
-    "subtitle": "That supports complex search queries",
+    "subtitle": "",
     "visual": {
       "kind": "gallery",
       "items": [
@@ -239,25 +250,82 @@
         }
       ]
     },
-    "proof": "The initial vision",
     "brand": false,
     "layout": "standard vision-three-screens vision-two-screens",
     "scope": [],
     "bottomPhrases": [],
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 1
+    "chapterIndex": 1,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
+  },
+  {
+    "id": "rewards-research-diner-control",
+    "project": "In-Store Rewards",
+    "eyebrow": "",
+    "title": "There’s more nuance to the vision",
+    "subtitle": "100 surveys sent · 12 user chats",
+    "visual": {
+      "kind": "gallery",
+      "items": [
+        {
+          "src": "/assets/rewards-vision/chat-1.svg?v=no-home-indicator-1",
+          "label": "Not just recommendations",
+          "device": true,
+          "before": true,
+          "alt": "Chat recommendation results"
+        },
+        {
+          "src": "/review/beyond-delivery/story-v2/assets/slide-25-figma/44-513/poster.jpg",
+          "videoSrc": "/review/beyond-delivery/story-v2/assets/slide-25-figma/44-513/matcha-map.mp4",
+          "label": "Allow personalized steering",
+          "alt": "Visual search on the map",
+          "device": true,
+          "hideDynamicIsland": true
+        }
+      ]
+    },
+    "brand": false,
+    "supportPoints": [
+      {
+        "title": "Even diners who liked the recommendations wanted more control regardless",
+        "body": ""
+      }
+    ],
+    "layout": "visual-focus research-methods-slide vision-three-screens vision-two-screens vision-with-captions",
+    "scope": [],
+    "chapterLabels": [
+      "Context",
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
+    ],
+    "chapterIndex": 1,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-starting-experience",
     "project": "In-Store Rewards",
     "eyebrow": "",
-    "title": "My research challenged the vision",
+    "title": "There are more critical gaps to address to build towards the vision",
     "subtitle": "100 surveys sent · 12 user chats",
     "visual": {
       "kind": "gallery",
@@ -276,7 +344,6 @@
         }
       ]
     },
-    "proof": "The experience at the time",
     "brand": false,
     "supportPoints": [
       {
@@ -296,13 +363,20 @@
     "scope": [],
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
     "chapterIndex": 1,
-    "baselineMetric": "0.5% first-time conversion"
+    "baselineMetric": "0.5% first-time conversion",
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-roadmap",
@@ -318,28 +392,35 @@
         "Personalization-led discovery"
       ],
       "after": [
-        "A · First-time conversion",
-        "B · Filters and map exploration",
-        "C · Personalization foundation"
+        "Try in-store first",
+        "Build the foundation for personalization",
+        "A more fitting way to browse via location"
       ],
-      "afterLabel": "New roadmap"
+      "afterLabel": "New roadmap",
+      "numberAfter": true
     },
-    "proof": "The revised roadmap",
     "brand": false,
     "layout": "visual-only roadmap-full",
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 1
+    "chapterIndex": 1,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-section-a",
     "project": "In-Store Rewards",
-    "title": "The real way to capture new users",
+    "title": "M1 · Try in-store first",
     "subtitle": "",
     "layout": "section-divider",
     "visual": null,
@@ -348,12 +429,19 @@
     "scope": [],
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 2
+    "chapterIndex": 2,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-education-setup",
@@ -375,12 +463,19 @@
     "scope": [],
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 2
+    "chapterIndex": 2,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-education-hypothesis",
@@ -415,18 +510,24 @@
         }
       ]
     },
-    "proof": "A · first-time conversion",
     "brand": false,
     "layout": "standard education-three-screens",
     "scope": [],
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 2
+    "chapterIndex": 2,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-value",
@@ -442,20 +543,26 @@
       "afterLiveSrc": "/review/case-study-v2/source-views/rewards-landing.html",
       "labelsBelow": true,
       "screenName": "Rewards dashboard",
-      "src": "/review/case-study-v2/source-views/rewards-landing-comparison.html?v=full-content-2"
+      "src": "/review/case-study-v2/source-views/rewards-landing-comparison.html?v=full-content-2&alignRatingStars=1"
     },
-    "proof": "A · first-time conversion",
     "brand": false,
     "layout": "visual-focus landing-showcase subtitle-lines",
     "scope": [],
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 2
+    "chapterIndex": 2,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-once-hooked",
@@ -507,23 +614,84 @@
       ],
       "labelsBelow": true
     },
-    "proof": "A · first-time conversion",
     "brand": false,
     "layout": "visual-focus",
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
     "chapterIndex": 2,
-    "metricProvenance": "User-supplied approximate lift for portfolio copy, Nov 10; not independently verified against an experiment readout."
+    "metricProvenance": "User-supplied approximate lift for portfolio copy, Nov 10; not independently verified against an experiment readout.",
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
+  },
+  {
+    "id": "rewards-section-c",
+    "project": "In-Store Rewards",
+    "title": "M2 · Build the foundation for personalization",
+    "subtitle": "",
+    "layout": "section-divider",
+    "visual": null,
+    "brand": false,
+    "eyebrow": "",
+    "chapterLabels": [
+      "Context",
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
+    ],
+    "chapterIndex": 3,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
+  },
+  {
+    "id": "rewards-personalization",
+    "project": "In-Store Rewards",
+    "eyebrow": "",
+    "title": "Shaping personalization with engineers",
+    "subtitle": "Model inputs, timing, latency, and refresh cadence",
+    "visual": {
+      "kind": "shared-relevance",
+      "src": "/review/case-study-v2/source-views/rewards-relevance.html?manual=1&rev=20261030-final",
+      "poster": "assets/final-relevance-poster.png"
+    },
+    "brand": false,
+    "layout": "standard relevance-showcase",
+    "chapterLabels": [
+      "Context",
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
+    ],
+    "chapterIndex": 3,
+    "metricProvenance": "User-supplied approximate lift for portfolio copy, Nov 10; not independently verified against an experiment readout.",
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-section-b",
     "project": "In-Store Rewards",
-    "title": "Make exploration feel effortless",
+    "title": "M3 · A more fitting way to browse via location",
     "subtitle": "",
     "layout": "section-divider",
     "visual": null,
@@ -532,12 +700,19 @@
     "scope": [],
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 3
+    "chapterIndex": 4,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-map-model",
@@ -547,22 +722,28 @@
     "subtitle": "",
     "visual": {
       "kind": "hover-map-comparison",
-      "src": "/review/case-study-v2/source-views/rewards-map-hover.html?autoplay=1",
+      "src": "/uber/rewards-map-hover.html?autoplay=1",
       "poster": "assets/final-map-comparison-poster.png"
     },
-    "proof": "B · discovery controls",
     "brand": false,
     "layout": "visual-only map-comparison-showcase",
     "scope": [],
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 3,
-    "metricProvenance": "User-supplied approximate lift for portfolio copy, Nov 10; not independently verified against an experiment readout."
+    "chapterIndex": 4,
+    "metricProvenance": "User-supplied approximate lift for portfolio copy, Nov 10; not independently verified against an experiment readout.",
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-map-options",
@@ -612,59 +793,23 @@
       "autoplay": false,
       "hoverPlay": true
     },
-    "proof": "Map model comparison",
     "layout": "standard education-three-screens map-side-by-side",
     "scope": [],
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
-    ],
-    "chapterIndex": 3
-  },
-  {
-    "id": "rewards-section-c",
-    "project": "In-Store Rewards",
-    "title": "Build toward the future",
-    "subtitle": "",
-    "layout": "section-divider",
-    "visual": null,
-    "brand": false,
-    "eyebrow": "",
-    "chapterLabels": [
-      "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
-    ],
-    "chapterIndex": 4
-  },
-  {
-    "id": "rewards-personalization",
-    "project": "In-Store Rewards",
-    "eyebrow": "",
-    "title": "Shaping personalization with engineers",
-    "subtitle": "Model inputs, timing, latency, and refresh cadence",
-    "visual": {
-      "kind": "shared-relevance",
-      "src": "/review/case-study-v2/source-views/rewards-relevance.html?manual=1&rev=20261030-final",
-      "poster": "assets/final-relevance-poster.png"
-    },
-    "proof": "C · future personalization",
-    "brand": false,
-    "layout": "standard relevance-showcase",
-    "chapterLabels": [
-      "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
     "chapterIndex": 4,
-    "metricProvenance": "User-supplied approximate lift for portfolio copy, Nov 10; not independently verified against an experiment readout."
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-production",
@@ -693,17 +838,23 @@
         }
       ]
     },
-    "proof": "Through to delivery",
     "brand": false,
     "layout": "standard production-grid-slide subtitle-lines",
     "chapterLabels": [
       "Context",
-      "Reset the roadmap",
-      "The real way to capture new users",
-      "Make exploration feel effortless",
-      "Build toward the future"
+      "Reframe the roadmap",
+      "Try in-store first",
+      "Build the foundation for personalization",
+      "A more fitting way to browse via location"
     ],
-    "chapterIndex": 4
+    "chapterIndex": 3,
+    "chapterMarkers": [
+      "•",
+      "•",
+      "M1",
+      "M2",
+      "M3"
+    ]
   },
   {
     "id": "rewards-results",
@@ -813,7 +964,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 0
   },
@@ -824,7 +975,6 @@
     "title": "DoorDash feels too expensive",
     "subtitle": "No.1 reason people churn (78%)",
     "visual": null,
-    "proof": "Reason for the new bets",
     "brand": false,
     "layout": "context-build affordability-baseline",
     "scope": [],
@@ -835,7 +985,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 0
   },
@@ -857,7 +1007,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 0
   },
@@ -884,7 +1034,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 0
   },
@@ -919,14 +1069,13 @@
         }
       ]
     },
-    "proof": "What the Meal Box had to solve",
     "brand": false,
     "layout": "standard meal-offering-grid",
     "scope": [],
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 0
   },
@@ -942,13 +1091,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": null
   },
@@ -964,13 +1113,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 0
   },
@@ -1009,13 +1158,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 0
   },
@@ -1026,20 +1175,19 @@
     "title": "My strategy: meet customers where they already browse",
     "subtitle": "Instead of doubling down on the Hub",
     "visual": null,
-    "proof": "Three intent moments",
     "brand": false,
     "layout": "standard",
     "scope": [],
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 0
   },
@@ -1063,20 +1211,19 @@
         "restoreSearchTop": "1"
       }
     },
-    "proof": "Three intent moments",
     "brand": false,
     "scope": [],
     "layout": "visual-focus home-comparison-v1 search-impact-labels",
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 0,
     "titleType": "phone-title",
@@ -1109,13 +1256,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 0,
     "titleType": "phone-title",
@@ -1134,13 +1281,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 1
   },
@@ -1167,20 +1314,19 @@
         }
       ]
     },
-    "proof": "Actual meal assortment and grouping comparison",
     "brand": false,
     "layout": "visual-focus",
     "scope": [],
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 1
   },
@@ -1209,13 +1355,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 1,
     "metricProvenance": "Potential impact figures supplied by Vivian on Nov 10; not independently verified experiment results."
@@ -1248,13 +1394,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 1
   },
@@ -1289,13 +1435,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 2,
     "metricProvenance": "Potential impact figures supplied by Vivian on Nov 10; not independently verified experiment results."
@@ -1304,7 +1450,7 @@
     "id": "meals-enjoy-divider",
     "project": "Affordable Meals",
     "eyebrow": "",
-    "title": "Enjoy the actual meal",
+    "title": "Want to order again",
     "subtitle": "",
     "visual": null,
     "brand": false,
@@ -1313,13 +1459,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 2
   },
@@ -1327,8 +1473,8 @@
     "id": "meals-quality-challenge",
     "project": "Affordable Meals",
     "eyebrow": "",
-    "title": "Keep quality consistent at scale",
-    "subtitle": "22,000+ meals\n900+ merchants in largest market",
+    "title": "How design can help expand selection\nand keep quality consistent at scale",
+    "subtitle": "Rich selection is key\n\n22,000+ meals\n900+ merchants in largest market",
     "brand": false,
     "visual": null,
     "layout": "statement meals-quality-spacing",
@@ -1336,13 +1482,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 2
   },
@@ -1350,7 +1496,7 @@
     "id": "meals-quality-merchants-divider",
     "project": "Affordable Meals",
     "eyebrow": "",
-    "title": "Scale across markets",
+    "title": "Make the system work",
     "subtitle": "",
     "visual": null,
     "brand": false,
@@ -1358,7 +1504,57 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
+    ],
+    "chapterIndex": 2
+  },
+  {
+    "id": "meals-merchant-ai-process",
+    "project": "Affordable Meals",
+    "eyebrow": "",
+    "title": "Start automating\nthe merchant side",
+    "subtitle": "Lots of learning and going in field",
+    "scope": [],
+    "visual": {
+      "kind": "closing-photos",
+      "items": [
+        {
+          "src": "/review/affordable-story/assets/closing/merchant-visit-02.jpeg",
+          "alt": "Merchant visit at Wow Tikka"
+        },
+        {
+          "src": "/review/affordable-story/assets/closing/merchant-visit-01.jpeg",
+          "alt": "Merchant visit at Dirty Water Pizza"
+        }
+      ]
+    },
+    "brand": false,
+    "layout": "visual-focus merchant-field-visit",
+    "chapterLabels": [
+      "Context",
+      "Consumer journey",
+      "Make the system work"
+    ],
+    "chapterIndex": 2
+  },
+  {
+    "id": "meals-merchant-tool-suite",
+    "project": "Affordable Meals",
+    "eyebrow": "",
+    "title": "A suite of merchant tools",
+    "subtitle": "Dif org, but finalized in weeks instead of months",
+    "scope": [],
+    "visual": {
+      "kind": "project-preview-live",
+      "src": "/uber/merchant-work-overview.html",
+      "poster": "assets/merchant-ratings-reviews-latest.png"
+    },
+    "brand": false,
+    "layout": "standard merchant-overview-centered",
+    "chapterLabels": [
+      "Context",
+      "Consumer journey",
+      "Make the system work"
     ],
     "chapterIndex": 2
   },
@@ -1367,7 +1563,7 @@
     "brand": false,
     "id": "meals-merchant-quality",
     "eyebrow": "",
-    "title": "Scale customer feedback",
+    "title": "Enlist customers for feedback",
     "subtitle": "3,000+ review photos a week\n68% of live Meal Boxes assessed",
     "visual": {
       "kind": "review-photo-collection",
@@ -1496,13 +1692,13 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
       "Discover it",
       "Want to try it",
-      "Enjoy the actual meal"
+      "Want to order again"
     ],
     "chapterSubIndex": 2
   },
@@ -1511,8 +1707,8 @@
     "brand": false,
     "id": "meals-merchant-process",
     "eyebrow": "",
-    "title": "Useful, but rarely visited",
-    "subtitle": "Developed item-table component for the system",
+    "title": "Deliver to the merchants",
+    "subtitle": "Developed item-table component for the system\nNext slide: rough IA options",
     "visual": {
       "kind": "merchant-live-portal",
       "src": "/review/merchant-portal/prototypes/koji-customer-reviews/insights/?item=ratings-reviews&reviews-brand=doordash&reviews-mealbox=mealbox-only&ia-study=b&ia-layout=table&presentation=clean&reviews-chrome=off&drawer=closed"
@@ -1522,7 +1718,41 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
+    ],
+    "chapterIndex": 2
+  },
+  {
+    "id": "meals-merchant-ia-comparison",
+    "project": "Affordable Meals",
+    "eyebrow": "",
+    "title": "Meal Box information architecture explorations",
+    "subtitle": "",
+    "brand": false,
+    "layout": "visual-only merchant-ia-comparison",
+    "visual": {
+      "kind": "merchant-live-portal",
+      "noChrome": true,
+      "src": "/review/merchant-portal/prototypes/koji-customer-reviews/insights/?item=ratings-reviews&reviews-brand=doordash&ia-study=a&ia-layout=table&reviews-chrome=off"
+    }
+  },
+  {
+    "project": "Affordable Meals",
+    "brand": false,
+    "id": "meals-merchant-process-title-free",
+    "eyebrow": "",
+    "title": "First place to test\nitem review cells",
+    "subtitle": "",
+    "visual": {
+      "kind": "merchant-live-portal",
+      "src": "/review/merchant-portal/prototypes/koji-customer-reviews/insights/?item=ratings-reviews&reviews-brand=doordash&reviews-mealbox=mealbox-only&ia-study=b&ia-layout=table&presentation=clean&reviews-chrome=off&drawer=closed"
+    },
+    "layout": "visual-focus merchant-portal-showcase",
+    "scope": [],
+    "chapterLabels": [
+      "Context",
+      "Consumer journey",
+      "Make the system work"
     ],
     "chapterIndex": 2
   },
@@ -1531,7 +1761,7 @@
     "brand": false,
     "id": "meals-merchant-report",
     "eyebrow": "",
-    "title": "Put feedback where merchants will see it",
+    "title": "Also where they directly sees it",
     "subtitle": "Workarounds without Eng support\n\n86% of identified failing items addressed",
     "visual": {
       "kind": "merchant-email",
@@ -1543,28 +1773,35 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 2
   },
   {
-    "id": "meals-merchant-ai-process",
     "project": "Affordable Meals",
-    "eyebrow": "",
-    "title": "Make merchant ideas tangible earlier",
-    "subtitle": "Weeks instead of months",
-    "scope": [],
-    "visual": {
-      "kind": "project-preview-live",
-      "src": "/review/case-study-v2/source-views/merchant-work-overview.html?v=email-caption-3",
-      "poster": "assets/merchant-ratings-reviews-latest.png"
-    },
     "brand": false,
-    "layout": "standard merchant-overview-centered",
+    "id": "meals-testing-affordable-meal-types",
+    "eyebrow": "",
+    "title": "In parallel, also testing\ncombining different affordable\nmeal types together",
+    "subtitle": "",
+    "visual": {
+      "kind": "gallery",
+      "items": [
+        {
+          "src": "/review/hub-next/hero-12-menu-6c9887.png",
+          "alt": "Affordability Hub",
+          "device": true,
+          "deviceFrame": true,
+          "liveSrc": "/review/hub-next/?view=lunch&deck=1"
+        }
+      ]
+    },
+    "layout": "visual-focus meals-testing-title",
+    "scope": [],
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 2
   },
@@ -1584,12 +1821,12 @@
         },
         {
           "value": "~2×",
-          "label": "Monthly new Meal Box customers",
+          "label": "Monthly new\nMeal Box customers",
           "detail": ""
         },
         {
           "value": "69%",
-          "label": "Weekly customers were returning",
+          "label": "Weekly customers\nwere returning",
           "detail": ""
         },
         {
@@ -1599,13 +1836,12 @@
         }
       ]
     },
-    "proof": "Program outcomes from user-supplied readouts",
     "brand": false,
     "layout": "standard outcome-summary",
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Scale across markets"
+      "Make the system work"
     ],
     "chapterIndex": 2
   },
@@ -1634,28 +1870,5 @@
         }
       ]
     }
-  },
-  {
-    "id": "closing-impact-recap",
-    "project": "Closing",
-    "title": "Thank you",
-    "subtitle": "Excited to build what’s next with AI!",
-    "eyebrow": "",
-    "brand": false,
-    "layout": "closing-with-photos",
-    "visual": {
-      "kind": "closing-photos",
-      "items": [
-        {
-          "src": "/review/affordable-story/assets/closing/merchant-visit-02.jpeg",
-          "alt": "Merchant visit at Wow Tikka"
-        },
-        {
-          "src": "/review/affordable-story/assets/closing/merchant-visit-01.jpeg",
-          "alt": "Merchant visit at Dirty Water Pizza"
-        }
-      ]
-    },
-    "scope": []
   }
 ]
