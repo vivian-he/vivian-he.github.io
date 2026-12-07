@@ -616,6 +616,7 @@ body.portfolio-presentation .toolbar,body.portfolio-presentation #review,body.po
 body.portfolio-presentation #outlineToggle{display:block!important;position:fixed!important;left:16px!important;top:16px!important;z-index:100!important;border:0!important;background:rgba(255,255,255,.92)!important;border-radius:10px!important;color:#555!important;width:38px!important;height:38px!important}
 body.portfolio-presentation #outline:not([hidden]){display:block!important;z-index:99!important;top:64px!important;bottom:16px!important}
 body.portfolio-presentation #outline[hidden]{display:none!important}
+body.portfolio-presentation.outline-open:not(.presenting) #viewport{width:auto!important}
 </style><script defer src="/review/shared/text-wrap.js?v=20261029-grid"></script><script src="/review/shared/about-me.js?v=intro-subtitle-19"></script><style>
 /* Equal presentation safe area on every edge, including large monitors */
 body.presenting{--presentation-padding:5vmin}
@@ -1236,7 +1237,14 @@ body.art-fullscreen #slide{border-radius:0!important}
  if(window.CASE_STUDY_V2_PORTABLE){$('download').hidden=true;$('saveState').textContent='Portable review copy · static visuals'}
  window.v2Deck={go,slides,visual,slideHTML};
 })();
-</script><script>document.body.classList.add('presenting','portfolio-presentation');window.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,[contenteditable=true]'))return;if(e.key.toLowerCase()==='p'){e.preventDefault();document.getElementById('outlineToggle').click()}if(e.key.toLowerCase()==='f'){e.preventDefault();document.documentElement.requestFullscreen?.().catch(()=>{})}});window.dispatchEvent(new Event('resize'));</script><script>
+</script><script>
+document.body.classList.add('portfolio-presentation');
+const openDoorDashOutline = new URLSearchParams(location.search).get('present') !== '1';
+document.body.classList.toggle('presenting', !openDoorDashOutline);
+if (openDoorDashOutline && document.getElementById('outline').hidden) {
+  document.getElementById('outlineToggle').click();
+}
+window.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,[contenteditable=true]'))return;if(e.key.toLowerCase()==='p'){e.preventDefault();document.getElementById('outlineToggle').click()}if(e.key.toLowerCase()==='f'){e.preventDefault();document.documentElement.requestFullscreen?.().catch(()=>{})}});window.dispatchEvent(new Event('resize'));</script><script>
 // Stationary overlay for the left column avoids cross-frame scroll lag.
 (()=>{const viewport=document.getElementById('viewport');let layer,copy;const clear=()=>{layer?.remove();copy?.remove();layer=copy=null};const cloneStyled=(source)=>{const clone=source.cloneNode(true),aa=[source,...source.querySelectorAll('*')],bb=[clone,...clone.querySelectorAll('*')];aa.forEach((a,i)=>{const c=getComputedStyle(a);bb[i].style.cssText=Array.from(c).map(k=>k+':'+c.getPropertyValue(k)).join(';')});return clone};
 addEventListener('message',e=>{if(e.data?.type!=='landing-fixed-left')return;const slide=document.querySelector('#slide .landing-showcase'),frame=slide?.querySelector('iframe[data-open-preview]');if(!frame||frame.contentWindow!==e.source)return;clear();const r=frame.getBoundingClientRect(),scale=r.width/frame.clientWidth,b=e.data.rect;layer=document.createElement('div');layer.dataset.staticPhoneScreen='';layer.style.cssText=`position:fixed;left:${r.left+b.left*scale}px;top:${r.top+b.top*scale}px;width:${b.width*scale}px;height:${b.height*scale}px;z-index:12;pointer-events:none`;layer.innerHTML=e.data.html;const inner=layer.firstElementChild;inner.style.cssText=`width:${b.width}px;transform:scale(${scale});transform-origin:top left`;document.body.append(layer);const original=slide.querySelector('.slide-copy');original.style.visibility='visible';const cr=original.getBoundingClientRect();copy=cloneStyled(original);copy.style.cssText+=`;position:fixed;left:${cr.left}px;top:${cr.top}px;width:${original.offsetWidth}px;height:${original.offsetHeight}px;transform:scale(${parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--scale'))||1});transform-origin:top left;margin:0;z-index:12;visibility:visible`;document.body.append(copy);original.style.visibility='hidden';frame.contentWindow.postMessage({type:'landing-left-hidden'},e.origin)});
