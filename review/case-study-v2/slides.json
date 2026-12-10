@@ -274,7 +274,7 @@
     "id": "rewards-research-diner-control",
     "project": "In-Store Rewards",
     "eyebrow": "",
-    "title": "There’s more nuance to the vision",
+    "title": "Even diners who liked the picks wanted room to explore",
     "subtitle": "100 surveys sent · 12 user chats",
     "visual": {
       "kind": "gallery",
@@ -297,12 +297,7 @@
       ]
     },
     "brand": false,
-    "supportPoints": [
-      {
-        "title": "Even diners who liked the recommendations wanted more control regardless",
-        "body": ""
-      }
-    ],
+    "supportPoints": [],
     "layout": "visual-focus research-methods-slide vision-three-screens vision-two-screens vision-with-captions",
     "scope": [],
     "chapterLabels": [
@@ -325,8 +320,8 @@
     "id": "rewards-starting-experience",
     "project": "In-Store Rewards",
     "eyebrow": "",
-    "title": "There are more critical gaps to address to build towards the vision",
-    "subtitle": "100 surveys sent · 12 user chats",
+    "title": "First, we had to get people to start using it",
+    "subtitle": "",
     "visual": {
       "kind": "gallery",
       "items": [
@@ -750,8 +745,8 @@
     "project": "In-Store Rewards",
     "brand": false,
     "eyebrow": "",
-    "title": "How I made map happen",
-    "subtitle": "See how it can scale across teams,\nand work backwards.",
+    "title": "How I made the map happen",
+    "subtitle": "I built the case for our team by showing\nwhere the map could work across DoorDash",
     "visual": {
       "kind": "map-options",
       "items": [
@@ -964,7 +959,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 0
   },
@@ -985,7 +980,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 0
   },
@@ -1007,7 +1002,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 0
   },
@@ -1034,7 +1029,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 0
   },
@@ -1075,7 +1070,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 0
   },
@@ -1091,7 +1086,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1113,7 +1108,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1158,7 +1153,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1181,7 +1176,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1217,7 +1212,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1256,7 +1251,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1281,7 +1276,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1320,7 +1315,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1355,7 +1350,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1370,8 +1365,8 @@
     "id": "meals-price-craft",
     "project": "Affordable Meals",
     "brand": false,
-    "title": "Influencing business strategy beyond UI",
-    "subtitle": "Where $12 stands out",
+    "title": "When does $12 feel like a deal?",
+    "subtitle": "I proposed testing where the $12 Meal Box\nstood out against comparable dishes",
     "eyebrow": "",
     "visual": {
       "kind": "annotated-comparison",
@@ -1394,7 +1389,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1435,7 +1430,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1459,7 +1454,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1473,8 +1468,8 @@
     "id": "meals-quality-challenge",
     "project": "Affordable Meals",
     "eyebrow": "",
-    "title": "How design can help expand selection\nand keep quality consistent at scale",
-    "subtitle": "Rich selection is key\n\n22,000+ meals\n900+ merchants in largest market",
+    "title": "Delivering the $12 promise\nrequires more than consumer design",
+    "subtitle": "Rich selection and consistent quality at scale\n\n22,000+ meals\n900+ merchants in largest market",
     "brand": false,
     "visual": null,
     "layout": "statement meals-quality-spacing",
@@ -1482,7 +1477,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1496,7 +1491,7 @@
     "id": "meals-quality-merchants-divider",
     "project": "Affordable Meals",
     "eyebrow": "",
-    "title": "Make the system work",
+    "title": "Make the system work at scale",
     "subtitle": "",
     "visual": null,
     "brand": false,
@@ -1504,7 +1499,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 2
   },
@@ -1512,8 +1507,8 @@
     "id": "meals-merchant-ai-process",
     "project": "Affordable Meals",
     "eyebrow": "",
-    "title": "Start automating\nthe merchant side",
-    "subtitle": "Lots of learning and going in field",
+    "title": "Expand design's impact into merchant operations",
+    "subtitle": "Joined merchant field visits to identify automation opportunities",
     "scope": [],
     "visual": {
       "kind": "closing-photos",
@@ -1533,7 +1528,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 2
   },
@@ -1541,8 +1536,8 @@
     "id": "meals-merchant-tool-suite",
     "project": "Affordable Meals",
     "eyebrow": "",
-    "title": "A suite of merchant tools",
-    "subtitle": "Dif org, but finalized in weeks instead of months",
+    "title": "A suite of tools to scale merchant operations",
+    "subtitle": "Cross-org collaboration,\nfinalized in weeks instead of months",
     "scope": [],
     "visual": {
       "kind": "project-preview-live",
@@ -1554,7 +1549,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 2
   },
@@ -1563,7 +1558,7 @@
     "brand": false,
     "id": "meals-merchant-quality",
     "eyebrow": "",
-    "title": "Enlist customers for feedback",
+    "title": "Enlist customers to assess meal quality at scale",
     "subtitle": "3,000+ review photos a week\n68% of live Meal Boxes assessed",
     "visual": {
       "kind": "review-photo-collection",
@@ -1692,7 +1687,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 1,
     "chapterSubLabels": [
@@ -1707,8 +1702,8 @@
     "brand": false,
     "id": "meals-merchant-process",
     "eyebrow": "",
-    "title": "Deliver to the merchants",
-    "subtitle": "Developed item-table component for the system\nNext slide: rough IA options",
+    "title": "Make quality feedback actionable at the item level",
+    "subtitle": "Introduced a reusable item-level review component",
     "visual": {
       "kind": "merchant-live-portal",
       "src": "/review/merchant-portal/prototypes/koji-customer-reviews/insights/?item=ratings-reviews&reviews-brand=doordash&reviews-mealbox=mealbox-only&ia-study=b&ia-layout=table&presentation=clean&reviews-chrome=off&drawer=closed"
@@ -1718,7 +1713,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 2
   },
@@ -1726,7 +1721,7 @@
     "id": "meals-merchant-ia-comparison",
     "project": "Affordable Meals",
     "eyebrow": "",
-    "title": "Meal Box information architecture explorations",
+    "title": "Explore scalable information architecture",
     "subtitle": "",
     "brand": false,
     "layout": "visual-only merchant-ia-comparison",
@@ -1741,7 +1736,7 @@
     "brand": false,
     "id": "meals-merchant-process-title-free",
     "eyebrow": "",
-    "title": "First place to test\nitem review cells",
+    "title": "Pilot item-level reviews within the existing system",
     "subtitle": "",
     "visual": {
       "kind": "merchant-live-portal",
@@ -1752,7 +1747,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 2
   },
@@ -1761,8 +1756,8 @@
     "brand": false,
     "id": "meals-merchant-report",
     "eyebrow": "",
-    "title": "Also where they directly sees it",
-    "subtitle": "Workarounds without Eng support\n\n86% of identified failing items addressed",
+    "title": "Brought quality feedback straight to merchants’ inboxes",
+    "subtitle": "AI-powered reporting without dedicated engineering support\n\n86% of identified failing items addressed",
     "visual": {
       "kind": "merchant-email",
       "src": "/review/merchant-report/index.html?deck=1&autoplay=0&mailSidebar=1&v=inbox-polish-3",
@@ -1773,7 +1768,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 2
   },
@@ -1782,7 +1777,7 @@
     "brand": false,
     "id": "meals-testing-affordable-meal-types",
     "eyebrow": "",
-    "title": "In parallel, also testing\ncombining different affordable\nmeal types together",
+    "title": "Test how different meal formats work together",
     "subtitle": "",
     "visual": {
       "kind": "gallery",
@@ -1801,7 +1796,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 2
   },
@@ -1841,7 +1836,7 @@
     "chapterLabels": [
       "Context",
       "Consumer journey",
-      "Make the system work"
+      "Make the system work at scale"
     ],
     "chapterIndex": 2
   },
@@ -1870,5 +1865,28 @@
         }
       ]
     }
+  },
+  {
+    "id": "rippling-thank-you",
+    "project": "Closing",
+    "title": "Thank you",
+    "subtitle": "Excited to build what’s next with AI!",
+    "eyebrow": "",
+    "brand": false,
+    "layout": "closing-with-photos",
+    "visual": {
+      "kind": "closing-photos",
+      "items": [
+        {
+          "src": "/review/affordable-story/assets/closing/merchant-visit-02.jpeg",
+          "alt": "Merchant visit at Wow Tikka"
+        },
+        {
+          "src": "/review/affordable-story/assets/closing/merchant-visit-01.jpeg",
+          "alt": "Merchant visit at Dirty Water Pizza"
+        }
+      ]
+    },
+    "scope": []
   }
 ]
